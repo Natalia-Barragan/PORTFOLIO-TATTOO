@@ -56,6 +56,8 @@ export const translations: Translations = {
   gallery_subtitle: { en: "Ideas en tu piel", es: "Ideas en tu piel", pt: "Ideias na pele" },
   paintings_gallery_title: { en: "Paintings Gallery", es: "Galería de Cuadros", pt: "Galeria de Quadros" },
   paintings_gallery_subtitle: { en: "Art on canvas", es: "Arte sobre lienzo", pt: "Arte sobre tela" },
+  paintings_store_cta: { en: "Visit Online Store", es: "Ver tienda online", pt: "Ver loja online" },
+  paintings_buy_cta: { en: "Buy in Store", es: "Comprar en la tienda", pt: "Comprar na loja" },
   makeup_gallery_title: { en: "Makeup Gallery", es: "Galería de Maquillaje", pt: "Galeria de Maquiagem" },
   makeup_gallery_subtitle: { en: "Editorial, film & artistic makeup", es: "Editorial, audiovisual y artístico", pt: "Editorial, audiovisual e artístico" },
   gallery_cta: { en: "Ready for your masterpiece? Book now", es: "¿Listo para tu obra maestra? Reservá ahora", pt: "Pronto para sua obra-prima? Reserve agora" },

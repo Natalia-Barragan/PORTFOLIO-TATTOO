@@ -3,9 +3,11 @@
 import { useEffect, useRef, useState } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import Image from "next/image"
-import { X } from "lucide-react"
+import { X, ArrowUpRight } from "lucide-react"
 import { useLanguage, type Language } from "@/lib/i18n"
 import BackToTopArrow from "@/components/scroll-to-top"
+
+const STORE_URL = "https://coniperez.mitiendanube.com/"
 
 interface PaintingItem {
   id: number
@@ -273,8 +275,17 @@ export default function PaintingsGallery() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="font-heading font-light text-3xl md:text-5xl text-white mb-3">{t("paintings_gallery_title")}</h2>
+            <h2 className="font-heading font-light text-3xl md:text-5xl text-white mb-4">{t("paintings_gallery_title")}</h2>
             {/* <p className="text-lg md:text-xl text-[#D1D5DB] font-light">{t("paintings_gallery_subtitle")}</p> */}
+            <a
+              href={STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-4 py-1.5 bg-metal-plateado text-black font-semibold text-xs tracking-wider uppercase rounded-full glow-accent hover:bg-white transition-all duration-300 hover:scale-105"
+            >
+              <span>{t("paintings_store_cta")}</span>
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
           </motion.div>
 
           {/* Deck: fotos apiladas que se abren en grilla al scrollear */}
@@ -325,13 +336,24 @@ export default function PaintingsGallery() {
               exit={{ scale: 0.9, y: 20 }}
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="relative h-[80vh]">
+              <div className="relative h-[74vh]">
                 <Image
                   src={lightboxItem.image || "/placeholder.svg"}
                   alt={lightboxItem.title[language]}
                   fill
                   className="object-contain"
                 />
+              </div>
+              <div className="mt-5 flex justify-center">
+                <a
+                  href={STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-7 py-3 bg-metal-plateado text-black font-semibold text-sm md:text-base rounded-full glow-accent hover:bg-white transition-all duration-300 hover:scale-105"
+                >
+                  <span>{t("paintings_buy_cta")}</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
               </div>
             </motion.div>
           </motion.div>

@@ -10,7 +10,7 @@
   --card-foreground: #ffffff;
   --popover: #1a1a1a;
   --popover-foreground: #ffffff;
-  --primary: #d4a574;
+  --primary: #d1d5db;
   --primary-foreground: #0a0a0a;
   --secondary: #2a2a2a;
   --secondary-foreground: #ffffff;
@@ -20,9 +20,9 @@
   --accent-foreground: #0a0a0a;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: rgba(212, 165, 116, 0.2);
+  --border: rgba(209, 213, 219, 0.2);
   --input: #2a2a2a;
-  --ring: #d4a574;
+  --ring: #9ca3af;
   --radius: 0.125rem;
 }
 
@@ -229,10 +229,13 @@ html.light-mode {
   --card-foreground: #141413;
   --popover: #F8F9FA;
   --popover-foreground: #141413;
+  --primary: #3F3F46;
+  --primary-foreground: #FFFFFF;
   --muted: #E2E5E9;
   --muted-foreground: #4B5563;
   --border: #CFD4DC;
   --input: #E2E5E9;
+  --ring: #71717A;
 }
 
 html.light-mode body,

@@ -279,12 +279,11 @@ export default function TypeformBooking({ isQuickConsultation, onBack }: Typefor
               : t("form_success_desc_full")}
           </p>
 
-          <Link href="/">
-            <Button
-              className="bg-[#2A2A2A] hover:bg-metal-plateado/20 text-metal-plateado border border-gray-300/30 hover:border-gray-300"
-            >
-              {t("form_success_back")}
-            </Button>
+          <Link
+            href="/"
+            className="inline-flex items-center justify-center px-10 py-4 bg-metal-plateado text-black font-semibold text-base rounded-full glow-accent hover:bg-white transition-all duration-300 hover:scale-105"
+          >
+            {t("form_success_back")}
           </Link>
         </div>
       </section>
