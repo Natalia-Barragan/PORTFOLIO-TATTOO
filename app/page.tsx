@@ -4,6 +4,8 @@ import TrustBar from "@/components/trust-bar"
 import ValueProposition from "@/components/value-proposition"
 import FeaturesShowcase from "@/components/features-showcase"
 import PortfolioGallery from "@/components/portfolio-gallery"
+import PaintingsGallery from "@/components/paintings-gallery"
+import MakeupGallery from "@/components/makeup-gallery"
 import AftercareSection from "@/components/aftercare-section"
 import ProcessTimeline from "@/components/process-timeline"
 
@@ -27,6 +29,12 @@ export default function Home() {
       {/* <FeaturesShowcase /> */}
       <section id="portfolio">
         <PortfolioGallery />
+      </section>
+      <section id="paintings">
+        <PaintingsGallery />
+      </section>
+      <section id="makeup">
+        <MakeupGallery />
       </section>
       <AftercareSection />
       {/* <section id="process">

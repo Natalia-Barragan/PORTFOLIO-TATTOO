@@ -50,9 +50,9 @@ export default function AboutMe() {
             visible: { opacity: 1, y: 0, transition: { duration: 0.6 } },
           }}
         >
-          <p className="text-metal-plateado text-sm font-semibold tracking-widest uppercase mb-4">
+          {/* <p className="text-metal-plateado text-sm font-semibold tracking-widest uppercase mb-4">
             {t("about_label")}
-          </p>
+          </p> */}
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">

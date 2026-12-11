@@ -54,6 +54,10 @@ export const translations: Translations = {
   // Gallery
   gallery_title: { en: "Tattoo Gallery", es: "Galería de Tattoos", pt: "Galeria de Tattoos" },
   gallery_subtitle: { en: "Ideas en tu piel", es: "Ideas en tu piel", pt: "Ideias na pele" },
+  paintings_gallery_title: { en: "Paintings Gallery", es: "Galería de Cuadros", pt: "Galeria de Quadros" },
+  paintings_gallery_subtitle: { en: "Art on canvas", es: "Arte sobre lienzo", pt: "Arte sobre tela" },
+  makeup_gallery_title: { en: "Makeup Gallery", es: "Galería de Maquillaje", pt: "Galeria de Maquiagem" },
+  makeup_gallery_subtitle: { en: "Editorial, film & artistic makeup", es: "Editorial, audiovisual y artístico", pt: "Editorial, audiovisual e artístico" },
   gallery_cta: { en: "Ready for your masterpiece? Book now", es: "¿Listo para tu obra maestra? Reservá ahora", pt: "Pronto para sua obra-prima? Reserve agora" },
   cat_all: { en: "All", es: "Todos", pt: "Todos" },
   cat_fineline: { en: "Fine Line", es: "Fine Line", pt: "Fine Line" },

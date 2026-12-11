@@ -238,6 +238,42 @@ const portfolioItems: PortfolioItem[] = [
   },
   {
     id: 13,
+    image: "/angel1.jpeg",
+    category: "Fine Line",
+    categoryKey: "cat_fineline",
+    year: 2024,
+    rotation: 6,
+    title: {
+      es: "Ángel",
+      en: "Angel",
+      pt: "Anjo",
+    },
+    description: {
+      es: "Ilustración monocromática con sombreado suave y trazo fino",
+      en: "Monochromatic illustration with soft shading and fine line",
+      pt: "Ilustração monocromática com sombreado suave e traço fino",
+    },
+  },
+  {
+    id: 14,
+    image: "/maradona1.jpeg",
+    category: "Portrait",
+    categoryKey: "cat_portrait",
+    year: 2024,
+    rotation: -7,
+    title: {
+      es: "Maradona",
+      en: "Maradona",
+      pt: "Maradona",
+    },
+    description: {
+      es: "Retrato ilustrativo monocromático en tinta negra",
+      en: "Monochromatic illustrative portrait in black ink",
+      pt: "Retrato ilustrativo monocromático em tinta preta",
+    },
+  },
+  {
+    id: 15,
     image: "/IMG_3593.jpg",
     category: "Custom",
     categoryKey: "cat_custom",
@@ -407,7 +443,7 @@ export default function PortfolioGallery() {
           <BackToTopArrow />
 
           <motion.div
-            className="text-center pt-20 pb-6 px-6"
+            className="text-center pt-28 md:pt-32 pb-6 px-6"
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
