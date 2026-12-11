@@ -94,7 +94,7 @@ export default function LuxuryFooter() {
             </a>.
           </p>
           <div className="flex justify-center md:justify-end gap-6 w-full md:w-auto mt-4 md:mt-0">
-            <FAQModal />
+            {/* <FAQModal /> */}
             <AftercareModal />
           </div>
         </div>
