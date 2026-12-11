@@ -131,7 +131,7 @@ export const translations: Translations = {
 
   // Value Proposition
   value_title: { en: "From Your Idea to the Skin", es: "De tu idea a la piel", pt: "Da sua ideia à pele" },
-  value_subtitle: { en: "A calm space to design together and work with precision.", es: "Un espacio tranquilo para diseñar juntos y trabajar con prolijidad.", pt: "Um espaço tranquilo para criar juntos e trabalhar com capricho." },
+  value_subtitle: { en: "A calm space to design together and work with precision", es: "Un espacio tranquilo para diseñar juntos y trabajar con prolijidad", pt: "Um espaço tranquilo para criar juntos e trabalhar com capricho" },
   value_card1_title: { en: "Technique and Artistic Sensitivity", es: "Técnica y Sensibilidad Artística", pt: "Técnica e Sensibilidade Artística" },
   value_card1_desc: {
     en: "My journey through visual arts, makeup, and tattoos gave me a deep understanding of anatomy and detail—whether ephemeral with makeup or permanent with ink. I offer you an impeccable fine line, a curated aesthetic, and all the precision you are looking for to transform your skin.",

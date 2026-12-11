@@ -414,7 +414,7 @@ export default function PortfolioGallery() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="font-heading font-light text-3xl md:text-5xl text-white mb-3">{t("gallery_title")}</h2>
-            <p className="text-lg md:text-xl text-[#D1D5DB] font-light">{t("gallery_subtitle")}</p>
+            {/* <p className="text-lg md:text-xl text-[#D1D5DB] font-light">{t("gallery_subtitle")}</p> */}
           </motion.div>
 
           {/* Filter Buttons */}
