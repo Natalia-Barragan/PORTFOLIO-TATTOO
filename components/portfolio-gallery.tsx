@@ -466,8 +466,7 @@ export default function PortfolioGallery() {
         </div>
       </section>
 
-      {/* CTA After Gallery: fuera de la section pinneada, para que no se
-          superponga con el scroll fijo de la galería */}
+      {/* CTA After Gallery comentado
       <motion.div
         className="text-center py-20"
         initial={{ opacity: 0, y: 20 }}
@@ -482,6 +481,7 @@ export default function PortfolioGallery() {
           {t("gallery_cta")}
         </a>
       </motion.div>
+      */}
 
       {/* Lightbox */}
       <AnimatePresence>

@@ -83,19 +83,18 @@ export default function AboutMe() {
                   />
                 </motion.div>
               </AnimatePresence>
-              
+
               {/* Subtle Overlay */}
               <div className="absolute inset-0 bg-linear-to-t from-black/40 to-transparent pointer-events-none z-10" />
-              
+
               {/* Image Indicators */}
               <div className="keep-dark absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2 z-20">
                 {images.map((_, i) => (
                   <button
                     key={i}
                     onClick={() => setCurrentImage(i)}
-                    className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                      currentImage === i ? "bg-white w-6" : "bg-white/40"
-                    }`}
+                    className={`w-2 h-2 rounded-full transition-all duration-300 ${currentImage === i ? "bg-white w-6" : "bg-white/40"
+                      }`}
                   />
                 ))}
               </div>
@@ -115,19 +114,29 @@ export default function AboutMe() {
               <h2 className="font-heading text-4xl md:text-5xl text-white mb-2 font-light">
                 {t("about_title")}
               </h2>
-              <p className="text-metal-plateado text-2xl font-semibold">
+              {/* <p className="text-metal-plateado text-2xl font-semibold">
                 {t("about_subtitle")}
-              </p>
+              </p> */}
             </div>
 
             {/* Description */}
-            <p className="text-[#D1D5DB] text-lg leading-relaxed">
-              {t("about_desc1")}
-            </p>
+            <div className="space-y-4">
+              <p className="text-[#D1D5DB] text-lg leading-relaxed">
+                {t("about_desc1")}
+              </p>
 
-            <p className="text-[#D1D5DB] text-lg leading-relaxed">
-              {t("about_desc2")}
-            </p>
+              <p className="text-[#D1D5DB] text-lg leading-relaxed">
+                {t("about_desc2")}
+              </p>
+
+              <p className="text-[#D1D5DB] text-lg leading-relaxed">
+                {t("about_desc3")}
+              </p>
+
+              <p className="text-[#D1D5DB] text-lg leading-relaxed">
+                {t("about_desc4")}
+              </p>
+            </div>
 
             {/* Stats */}
             <div className="grid grid-cols-3 gap-6 pt-8 border-t border-gray-300/20">

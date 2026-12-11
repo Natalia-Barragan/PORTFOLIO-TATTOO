@@ -16,8 +16,8 @@ export default function AftercareModal() {
     const steps = [
         { icon: Shield, title: t("aftercare_step1_title"), desc: t("aftercare_step1_desc") },
         { icon: Droplet, title: t("aftercare_step2_title"), desc: t("aftercare_step2_desc") },
-        { icon: Sun, title: t("aftercare_step3_title"), desc: t("aftercare_step3_desc") },
-        { icon: HeartPulse, title: t("aftercare_step4_title"), desc: t("aftercare_step4_desc") },
+        { icon: HeartPulse, title: t("aftercare_step3_title"), desc: t("aftercare_step3_desc") },
+        { icon: Sun, title: t("aftercare_step4_title"), desc: t("aftercare_step4_desc") },
     ]
 
     return (

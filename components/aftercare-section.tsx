@@ -21,12 +21,12 @@ export default function AftercareSection() {
       description: t("aftercare_step2_desc"),
     },
     {
-      icon: Sun,
+      icon: HeartPulse,
       title: t("aftercare_step3_title"),
       description: t("aftercare_step3_desc"),
     },
     {
-      icon: HeartPulse,
+      icon: Sun,
       title: t("aftercare_step4_title"),
       description: t("aftercare_step4_desc"),
     },

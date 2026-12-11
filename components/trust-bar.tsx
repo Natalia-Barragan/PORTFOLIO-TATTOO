@@ -8,13 +8,13 @@ export default function TrustBar() {
   const { t } = useLanguage()
 
   const awards = [
-    { icon: Palette, text: t("trust_1") },
-    { icon: Heart, text: t("trust_2") },
+    { icon: Feather, text: t("trust_tattoo") },
+    { icon: Palette, text: t("trust_artist") },
+    { icon: Sparkles, text: t("trust_makeup") },
+    { icon: Heart, text: t("trust_1") },
     { icon: Globe, text: t("trust_3") },
     { icon: Feather, text: t("trust_4") },
     { icon: Pencil, text: t("trust_5") },
-    { icon: Microscope, text: t("trust_6") },
-    { icon: Sparkles, text: t("trust_7") },
     { icon: Star, text: t("trust_8") },
     { icon: Award, text: t("trust_9") },
   ]

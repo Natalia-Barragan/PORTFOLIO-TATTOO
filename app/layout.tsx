@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "CONI PEREZ | Portfolio",
-    description: "Custom designs and precision art. Book your exclusive consultation.",
+    description: "Artista plástica, tatuadora y maquilladora.",
     images: ["/opengraph-image.png"],
   },
 }

@@ -28,27 +28,27 @@ export const translations: Translations = {
   // Aftercare Steps
   aftercare_step1_title: { en: "1. First Hours", es: "1. Primeras Horas", pt: "1. Primeiras Horas" },
   aftercare_step1_desc: {
-    en: "Remove the protective film after 2 to 4 hours. Wash the area immediately with lukewarm water and neutral soap to remove ink and plasma residues. Pat dry gently with disposable paper towels; never rub.",
-    es: "Retira el film protector tras 2 a 4 horas. Lava la zona inmediatamente con agua tibia y jabón neutro para eliminar residuos de tinta y plasma. Seca dando toques suaves con toallas de papel desechables; nunca frotes.",
-    pt: "Remova o filme protetor após 2 a 4 horas. Lave a área imediatamente com água morna e sabão neutro para remover resíduos de tinta e plasma. Seque suavemente com papel toalha descartável; nunca esfregue."
+    en: "Keep the protective film or dermal patch on for at least 6 hours. During this time, your skin releases plasma, a natural defense key to healing. Larger tattoos may stay covered longer as advised.",
+    es: "Dejá el film protector o el parche dérmico al menos 6 horas. En esas horas la piel despide plasma, una defensa natural clave para cicatrizar. En tatuajes grandes puede quedar más tiempo según indicación.",
+    pt: "Deixe o filme protetor ou adesivo dérmico por pelo menos 6 horas. Nessas horas a pele libera plasma, uma defesa natural essencial para cicatrizar. Em tatuagens grandes pode ficar mais tempo conforme orientação."
   },
-  aftercare_step2_title: { en: "2. Hygiene & Washing", es: "2. Higiene y Lavado", pt: "2. Higiene e Lavagem" },
+  aftercare_step2_title: { en: "2. First Washes", es: "2. Primeros Lavados", pt: "2. Primeiras Lavagens" },
   aftercare_step2_desc: {
-    en: "Wash your tattoo 2 or 3 times a day. It is essential to keep the area clean while avoiding excessive moisture. Always use clean hands and avoid sponges. Let the skin breathe for as long as possible.",
-    es: "Lava tu tatuaje 2 o 3 veces al día. Es fundamental mantener la zona limpia pero evitar el exceso de humedad. Usa siempre las manos limpias y evita el uso de esponjas. Deja que la piel respire el mayor tiempo posible.",
-    pt: "Lave sua tatuagem 2 ou 3 vezes ao dia. É essencial manter a área limpa, mas evite umidade excessiva. Use sempre as mãos limpas e evite esponjas. Deixe a pele respirar o máximo possível."
+    en: "When you remove the wrap, wash the tattoo with pH-neutral soap. Do the first two washes without cream so your skin can finish releasing any excess fluid.",
+    es: "Cuando retires el plástico, lavá el tatuaje con jabón de pH neutro. Los dos primeros lavados hacelos sin crema para dejar que la piel termine de liberar lo que tenga que supurar.",
+    pt: "Ao retirar o plástico, lave a tatuagem com sabonete de pH neutro. Faça as duas primeiras lavagens sem creme para deixar a pele terminar de liberar o que precisar."
   },
-  aftercare_step3_title: { en: "3. Proper Hydration", es: "3. Hidratación Justa", pt: "3. Hidratação Adequada" },
+  aftercare_step3_title: { en: "3. Daily Routine & Cream", es: "3. Rutina y Crema", pt: "3. Rotina e Creme" },
   aftercare_step3_desc: {
-    en: "Starting on the second or third day, apply a very thin layer of specific aftercare ointment. Too much cream can suffocate pores; skin should look hydrated, but never shiny or greasy.",
-    es: "A partir del segundo o tercer día, aplica una capa muy fina de pomada específica. El exceso de crema puede asfixiar los poros; la piel debe verse hidratada, pero nunca brillante o grasosa.",
-    pt: "A partir del segundo ou terceiro dia, aplique uma camada muito fina de pomada específica. O excesso de creme pode sufocar os poros; a pele deve parecer hidratada, mas nunca brilhante ou gordurosa."
+    en: "Start applying a neutral cream only from the third wash onward. From then on, wash it 3 times a day and apply cream after each wash for at least 20 days.",
+    es: "Recién a partir del tercer lavado empezá a aplicar crema neutra. Desde ese momento, hacé 3 lavados por día y ponete crema después de cada uno durante al menos 20 días.",
+    pt: "Somente a partir da terceira lavagem comece a aplicar um creme neutro. A partir daí, faça 3 lavagens por dia e passe creme após cada uma por pelo menos 20 dias."
   },
-  aftercare_step4_title: { en: "4. Risk Factors", es: "4. Factores de Riesgo", pt: "4. Fatores de Risco" },
+  aftercare_step4_title: { en: "4. Sun & Sunscreen", es: "4. Sol y Protector", pt: "4. Sol e Protetor" },
   aftercare_step4_desc: {
-    en: "During the first 20 days, avoid sun, pools, and saunas. Under no circumstances should you pick scabs or scratch the tattoo, as you could remove pigment and cause permanent scarring.",
-    es: "Durante los primeros 20 días, evita el sol, piscinas y saunas. Bajo ninguna circunstancia debes arrancar las costras o rascar el tatuaje, ya que podrías retirar pigmento y dejar cicatrices permanentes.",
-    pt: "Durante os primeiros 20 dias, evite sol, piscinas e saunas. Sob nenhuma circunstância você deve arrancar cascas ou coçar a tatuagem, pois isso pode remover o pigmento e causar cicatrizes permanentes."
+    en: "Avoid direct sun and sunscreen for the first 20 days, as healing skin can get irritated. After those 20 days, always use sunscreen to protect your tattoo long-term.",
+    es: "Durante esos 20 días no puede recibir sol directo ni protector solar, ya que la piel sigue curándose y puede irritarse. Pasado ese plazo, usá protector solar siempre para cuidarlo a largo plazo.",
+    pt: "Durante esses 20 dias evite sol direto e protetor solar, pois a pele ainda está cicatrizando e pode irritar. Passado esse prazo, use protetor solar sempre para cuidar dela a longo prazo."
   },
 
   // Gallery
@@ -65,9 +65,9 @@ export const translations: Translations = {
 
   // Footer
   footer_desc: {
-    en: "Independent visual artist and tattooer. Specializing in Fine Line and custom designs with technical precision and artistic sensitivity.",
-    es: "Artista visual y tatuadora independiente. Especializada en Fine Line y diseños personalizados con precisión técnica y sensibilidad artística.",
-    pt: "Artista visual e tatuadora independente. Especializada em Fine Line e desenhos personalizados com precisão técnica e sensibilidade artística."
+    en: "Visual artist, makeup artist, and tattoo artist.",
+    es: "Artista plástica, maquilladora y tatuadora.",
+    pt: "Artista plástica, maquiadora e tatuadora."
   },
   footer_contact: { en: "Contact", es: "Contacto", pt: "Contato" },
   footer_location: { en: "Location", es: "Ubicación", pt: "Localização" },
@@ -76,22 +76,32 @@ export const translations: Translations = {
 
   // Hero Trust Indicators
   hero_custom: { en: "Fine Line Specialist", es: "Especialista en Fine Line", pt: "Especialista em Fine Line" },
-  hero_precision: { en: "Visual Artist's Perspective", es: "Mirada de Artista Plástica", pt: "Olhar de Artista Plástica" },
-  hero_studio: { en: "International Career", es: "Trayectoria Internacional", pt: "Trajetória Internacional" },
+  hero_precision: { en: "Visual Artist", es: "Artista Plástica", pt: "Artista Plástica" },
+  hero_studio: { en: "Argentina - Brazil", es: "Argentina - Brasil", pt: "Argentina - Brasil" },
 
   // About Me
   about_label: { en: "About Me", es: "Sobre mí", pt: "Sobre mim" },
-  about_title: { en: "My Vision, Your Skin", es: "Mi Mirada, Tu Piel", pt: "Meu Olhar, Sua Pele" },
+  about_title: { en: "About Me", es: "Sobre mí", pt: "Sobre mim" },
   about_subtitle: { en: "Art in every stroke", es: "Arte en cada trazo", pt: "Arte em cada traço" },
   about_desc1: {
-    en: "I am Coni Pérez, a visual artist and tattoo artist. My journey began among canvases and brushes, and today I bring that same sensitivity to the skin through Fine Line work. With years of experience between Argentina and Brazil, I have perfected a style that prioritizes subtlety, cleanliness, and visual harmony.",
-    es: "Soy Coni Pérez, artista plástica y tatuadora. Mi camino empezó entre lienzos y pinceles, y hoy esa misma sensibilidad la llevo a la piel a través del Fine Line. Con años de trayectoria entre Argentina y Brasil, he perfeccionado un estilo que prioriza la sutileza, la limpieza y la armonía visual.",
-    pt: "Sou Coni Pérez, artista plástica e tatuadora. Meu caminho começou entre telas e pincéis, e hoje levo essa mesma sensibilidade para a pele através do Fine Line. Com anos de trajetória entre a Argentina e o Brasil, aperfeiçoei um estilo que prioriza a sutileza, a limpeza e a harmonia visual."
+    en: "I am a visual artist, makeup artist, and tattoo artist. I have been working independently for 13 years.",
+    es: "Soy artista plástica, maquilladora y tatuadora. Trabajo de forma autónoma hace 13 años.",
+    pt: "Sou artista plástica, maquiadora e tatuadora. Trabalho de forma autônoma há 13 anos."
   },
   about_desc2: {
-    en: "As a professional and forensic makeup artist, I bring a unique technical precision to every design. I don't just aim to tattoo; I seek to interpret your idea with the rigor of a specialist and the soul of a visual artist.",
-    es: "Como maquilladora profesional y forense, aporto una precisión técnica única a cada diseño. No solo busco tatuar; busco interpretar tu idea con el rigor de una especialista y el alma de una artista plástica.",
-    pt: "Como maquiadora profissional e forense, trago uma precisão técnica única a cada desenho. Não busco apenas tatuar; busco interpretar sua ideia com o rigor de uma especialista e a alma de uma artista plástica."
+    en: "As a tattoo artist, I have spent 9 years designing unique pieces in an illustrative and monochromatic style. I use black ink and its dilutions to create different shades. I work in Rio de Janeiro and in La Plata, Buenos Aires Province.",
+    es: "Como tatuadora, llevo 9 años diseñando piezas únicas con un estilo ilustrativo y monocromático. Utilizo tinta negra y sus diluciones para generar diferentes tonalidades. Trabajo en Río de Janeiro y en La Plata, provincia de Buenos Aires.",
+    pt: "Como tatuadora, há 9 anos crio peças únicas com um estilo ilustrativo e monocromático. Utilizo tinta preta e suas diluições para gerar diferentes tonalidades. Trabalho no Rio de Janeiro e em La Plata, província de Buenos Aires."
+  },
+  about_desc3: {
+    en: "As a makeup artist, I have specialized in fashion, editorials, campaigns, social media content, social events, film, television, theater, live shows, special effects, and audiovisual projects in general.",
+    es: "Como maquilladora me especialicé en moda, editoriales, campañas, contenido para redes, eventos sociales, cine, televisión, teatro, shows, efectos especiales y proyectos audiovisuales en general.",
+    pt: "Como maquiadora, me especializei em moda, editoriais, campanhas, conteúdo para redes sociais, eventos sociais, cinema, televisão, teatro, shows, efeitos especiais e projetos audiovisuais em geral."
+  },
+  about_desc4: {
+    en: "I work in a comprehensive way, bringing my own creative perspective to every project.",
+    es: "Trabajo de manera integral aportando mi propia mirada creativa a cada proyecto.",
+    pt: "Trabalho de maneira integral, trazendo meu próprio olhar criativo para cada projeto."
   },
   about_stat1: { en: "TATTOOS", es: "TATUAJES", pt: "TATUAGENS" },
   about_stat2: { en: "YEARS OF ART", es: "AÑOS DE ARTE", pt: "ANOS DE ARTE" },
@@ -110,23 +120,23 @@ export const translations: Translations = {
 
   // Trust Bar
   trust_1: { en: "Visual Artist's Perspective", es: "Mirada de Artista Plástica", pt: "Olhar de Artista Plástica" },
-  trust_2: { en: "From Canvas to Skin", es: "De la Tela a la Piel", pt: "Da Tela para a Pele" },
+  trust_tattoo: { en: "Tattoo Artist", es: "Tatuadora", pt: "Tatuadora" },
+  trust_artist: { en: "Visual Artist", es: "Artista Plástica", pt: "Artista Plástica" },
+  trust_makeup: { en: "Makeup Artist", es: "Maquilladora", pt: "Maquiadora" },
   trust_3: { en: "Argentinian Career in Brazil", es: "Trayectoria Argentina en Brasil", pt: "Trajetória Argentina no Brasil" },
   trust_4: { en: "Fine Line Specialist", es: "Especialista en Fine Line", pt: "Especialista em Fine Line" },
   trust_5: { en: "Author Illustrations", es: "Ilustraciones de Autor", pt: "Ilustrações de Autor" },
-  trust_6: { en: "Forensic and Aesthetic Precision", es: "Precisión Forense y Estética", pt: "Precisão Forense e Estética" },
-  trust_7: { en: "Subtlety in Every Stroke", es: "Sutileza en cada Trazo", pt: "Sutileza em cada Traço" },
   trust_8: { en: "Technique and Sensitivity", es: "Técnica y Sensibilidad", pt: "Técnica e Sensibilidade" },
   trust_9: { en: "Tattoo and Makeup Workshops", es: "Workshops de Tatuaje y Maquillaje", pt: "Workshops de Tatuagem e Maquiagem" },
 
   // Value Proposition
-  value_title: { en: "The Art of Feeling Confident", es: "El Arte de Sentirse Seguro", pt: "A Arte de se Sentir Seguro" },
-  value_subtitle: { en: "My experience meets your idea. Precision meets emotion.", es: "Mi experiencia se une a tu idea. La precisión se une a la emoción.", pt: "Minha experiência une-se à sua ideia. A precisão une-se à emoção." },
+  value_title: { en: "From Your Idea to the Skin", es: "De tu idea a la piel", pt: "Da sua ideia à pele" },
+  value_subtitle: { en: "A calm space to design together and work with precision.", es: "Un espacio tranquilo para diseñar juntos y trabajar con prolijidad.", pt: "Um espaço tranquilo para criar juntos e trabalhar com capricho." },
   value_card1_title: { en: "Technique and Artistic Sensitivity", es: "Técnica y Sensibilidad Artística", pt: "Técnica e Sensibilidade Artística" },
   value_card1_desc: {
-    en: "My background in visual arts and forensic makeup allows me to master anatomy and detail. I offer you an impeccable fine line and a curated aesthetic, transforming your skin into a work of art with the neatness you seek.",
-    es: "Mi formación en artes plásticas y maquillaje forense me permite dominar la anatomía y el detalle. Te ofrezco un trazo fino impecable y una estética cuidada, transformando tu piel en una obra de arte con la prolijidad que buscás.",
-    pt: "Minha formação em artes plásticas e maquiagem forense me permite dominar a anatomia e o detalhe. Ofereço um traço fino impecável e uma estética cuidadosa, transformando sua pele em uma obra de arte com a prolijidade que você procura."
+    en: "My journey through visual arts, makeup, and tattoos gave me a deep understanding of anatomy and detail—whether ephemeral with makeup or permanent with ink. I offer you an impeccable fine line, a curated aesthetic, and all the precision you are looking for to transform your skin.",
+    es: "Mi recorrido por las artes plásticas, el maquillaje y los tatuajes me dieron una mirada profunda sobre la anatomía y el detalle. Ya sea de forma efímera con el maquillaje o permanente con la tinta. Te ofrezco un impecable trazo fino, una estética cuidada y toda la prolijidad que buscás para transformar tu piel.",
+    pt: "Minha trajetória pelas artes plásticas, pela maquiagem e pelas tatuagens me deu um olhar profundo sobre a anatomia e o detalhe, seja de forma efêmera com a maquiagem ou permanente com a tinta. Ofereço um traço fino impecável, uma estética cuidadosa e toda a precisão que você procura para transformar a sua pele."
   },
   value_card2_title: { en: "A Close and Transparent Process", es: "Un Proceso Cercano y Transparente", pt: "Um Processo Próximo e Transparente" },
   value_card2_desc: {

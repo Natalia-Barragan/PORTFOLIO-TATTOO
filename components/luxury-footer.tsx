@@ -32,6 +32,15 @@ export default function LuxuryFooter() {
               <Instagram className="w-4 h-4 text-white/80 group-hover:text-metal-plateado transition-colors" />
               <span className="text-sm text-[#D1D5DB] group-hover:text-white transition-colors">@coni.perez</span>
             </a>
+            <a
+              href="https://instagram.com/coniperez.makeup"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 px-4 py-2 rounded-full border border-white/20 hover:border-metal-plateado hover:bg-white/5 transition-all duration-300 group mt-4"
+            >
+              <Instagram className="w-4 h-4 text-white/80 group-hover:text-metal-plateado transition-colors" />
+              <span className="text-sm text-[#D1D5DB] group-hover:text-white transition-colors">@coniperez.makeup</span>
+            </a>
           </div>
 
           {/* Contact */}
